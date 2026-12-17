@@ -74,7 +74,7 @@ export const portfolioData = {
     name: 'Nilu Panchal',
     brandTag: 'lexusnc.me',
     liveBadge: 'Hosted on Oracle Cloud • Routed via NGINX & Tailscale',
-    headline: 'Full Stack Developer',
+    headline: 'Full Stack Developer1',
     tagline:
       'Building scalable React, TypeScript & Node.js applications deployed on Linux cloud servers',
     summary:
